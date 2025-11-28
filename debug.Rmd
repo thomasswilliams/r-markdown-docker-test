@@ -1,0 +1,27 @@
+---
+title: "debug.Rmd"
+subtitle: "View installed and loaded R packages for troubleshooting deployment, see blog post at "
+author: "Thomas Williams <https://github.com/thomasswilliams>"
+output: html_document
+runtime: shiny
+---
+
+``` {r global, echo = FALSE, message = FALSE, warning = FALSE}
+# load packages
+# sessioninfo: R Session Information
+# https://github.com/r-lib/sessioninfo
+library(sessioninfo)
+# details: R Package to Create Details HTML Tag for Markdown and Package Documentation
+# https://github.com/yonicd/details
+library(details)
+
+library(dplyr)
+```
+
+```{r, echo = FALSE, comment = NA}
+# initially collapsed environment and package versions from sessionInfo()
+# requires "sessioninfo" and "details" packages
+# adapted from https://cran.r-project.org/web/packages/details/vignettes/sessioninfo.html 
+sessioninfo::session_info() %>%
+  details::details(open = TRUE)
+```

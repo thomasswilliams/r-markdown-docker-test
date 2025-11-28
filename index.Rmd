@@ -1,0 +1,8 @@
+---
+title: "R Markdown, Dockerised"
+output: html_document
+runtime: shiny
+---
+
+<!-- caution: file names are case-sensitive -->
+* [debug.Rmd](debug.Rmd)
