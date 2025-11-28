@@ -4,8 +4,11 @@ FROM rocker/shiny
 # install required R packages (Shiny already present)
 RUN R -e "install.packages(c('dplyr', 'rmarkdown', 'sessioninfo', 'details'))"
 
-# copy RMarkdown files into Shiny Server directory
-COPY *.Rmd /srv/shiny-server/
+# remove sample files from Shiny Server base directory
+RUN rm -rf /srv/shiny-server/
+
+# copy RMarkdown files and favicon from this repo into Shiny Server base directory
+COPY *.Rmd favicon.ico /srv/shiny-server/
 
 # make use of in-built "shiny" user in image to run as non-root
 # set permissions on copied files, so "shiny" user can read
