@@ -1,6 +1,6 @@
 ---
 title: "debug.Rmd"
-subtitle: "View installed and loaded R packages for troubleshooting deployment, see blog post at "
+subtitle: "View installed and loaded R packages for troubleshooting deployment, see blog post at https://thomasswilliams.github.io/development/r/2026/02/27/dockerizing-r-markdown-shiny"
 author: "Thomas Williams <https://github.com/thomasswilliams>"
 output: html_document
 runtime: shiny
@@ -14,12 +14,12 @@ library(sessioninfo)
 # details: R Package to Create Details HTML Tag for Markdown and Package Documentation
 # https://github.com/yonicd/details
 library(details)
-
+# dplyr for piping with "%>%"
 library(dplyr)
 ```
 
 ```{r, echo = FALSE, comment = NA}
-# initially collapsed environment and package versions from sessionInfo()
+# initially expanded environment and package versions from sessionInfo()
 # requires "sessioninfo" and "details" packages
 # adapted from https://cran.r-project.org/web/packages/details/vignettes/sessioninfo.html 
 sessioninfo::session_info() %>%

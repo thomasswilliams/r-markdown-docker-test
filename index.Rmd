@@ -1,8 +1,15 @@
 ---
-title: "R Markdown, Dockerised"
+title: "index.Rmd"
 output: html_document
 runtime: shiny
 ---
 
-<!-- caution: file names are case-sensitive -->
+<!-- "index" page (served as the default page if the base URL, without specifying a page, is used)
+     can simply hard-code links to other R Markdown files in this directory
+     caution: file names are case-sensitive -->
 * [debug.Rmd](debug.Rmd)
+
+``` {js}
+// on loading this page, redirect immediately to "debug.Rmd"
+window.location.href = "debug.Rmd";
+```
