@@ -21,7 +21,7 @@ library(dplyr)
 ```{r, echo = FALSE, comment = NA}
 # initially expanded environment and package versions from sessionInfo()
 # requires "sessioninfo" and "details" packages
-# adapted from https://cran.r-project.org/web/packages/details/vignettes/sessioninfo.html 
+# adapted from https://cran.r-project.org/web/packages/details/vignettes/sessioninfo.html
 sessioninfo::session_info() %>%
   details::details(open = TRUE)
 ```
