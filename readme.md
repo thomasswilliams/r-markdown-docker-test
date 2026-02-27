@@ -1,7 +1,7 @@
 r-markdown-docker-test
 ----------------------
 
-Quick demo of Dockerising a folder of R Markdown files, run using `shiny`. See my blog post at <https://thomasswilliams.github.io/development/r/2026/02/27/dockerizing-r-markdown-shiny> and further reading at <https://www.appsilon.com/post/r-shiny-docker-getting-started>, <https://peacelily.quarto.pub/scaling-shiny-applications/>, <https://github.com/tidy-intelligence/quarto-dashboard-shiny-docker> and <https://code.markedmondson.me/shiny-cloudrun/>.
+Quick demo of Dockerising a folder of R Markdown files, run using `shiny`. See my blog post at <https://thomasswilliams.github.io/development/r/2026/02/27/dockerizing-r-markdown-shiny>. Further reading at <https://www.appsilon.com/post/r-shiny-docker-getting-started>, <https://peacelily.quarto.pub/scaling-shiny-applications/>, <https://github.com/tidy-intelligence/quarto-dashboard-shiny-docker> and <https://code.markedmondson.me/shiny-cloudrun/>.
 
 Requires Docker.
 
